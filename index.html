@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Pablo Soares Lopes | QA Analyst & Test Automation</title>
+
+  <meta
+    name="description"
+    content="Portfólio profissional de Pablo Soares Lopes, Analista de Qualidade de Software com experiência em governança de TI, testes manuais e automação."
+  />
+  <meta name="author" content="Pablo Soares Lopes" />
+  <meta name="theme-color" content="#071018" />
+
+  <meta property="og:title" content="Pablo Soares Lopes | Quality Assurance" />
+  <meta
+    property="og:description"
+    content="Transformando requisitos em software confiável através da qualidade."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #071018;
+      --bg-soft: #0a1420;
+      --card: #101826;
+      --card-light: #142131;
+      --text: #f5f7fa;
+      --muted: #a8b2c1;
+      --muted-dark: #718096;
+      --line: rgba(168, 178, 193, 0.14);
+      --accent: #38bdf8;
+      --accent-strong: #22c55e;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --success-soft: rgba(34, 197, 94, 0.12);
+      --radius: 18px;
+      --max-width: 1180px;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 85% 5%, rgba(56, 189, 248, 0.08), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: "Inter", sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.22;
+      background-image:
+        linear-gradient(rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: linear-gradient(to bottom, black, transparent 80%);
+      z-index: -1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 110px 0;
+      position: relative;
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: 48px;
+    }
+
+    .eyebrow {
+      align-items: center;
+      color: var(--accent);
+      display: flex;
+      font-size: 0.76rem;
+      font-weight: 700;
+      gap: 10px;
+      letter-spacing: 0.16em;
+      margin-bottom: 17px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      background: var(--accent);
+      border-radius: 999px;
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.75);
+      content: "";
+      height: 7px;
+      width: 7px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: "Space Grotesk", sans-serif;
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 9vw, 7rem);
+      letter-spacing: -0.075em;
+      max-width: 850px;
+    }
+
+    h2 {
+      font-size: clamp(2.2rem, 5vw, 3.7rem);
+      letter-spacing: -0.055em;
+    }
+
+    h3 {
+      font-size: 1.35rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-top: 20px;
+      max-width: 640px;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(7, 16, 24, 0.76);
+      border-bottom: 1px solid rgba(168, 178, 193, 0.1);
+      backdrop-filter: blur(18px);
+      left: 0;
+      position: fixed;
+      right: 0;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav-inner {
+      align-items: center;
+      display: flex;
+      height: 78px;
+      justify-content: space-between;
+    }
+
+    .brand {
+      align-items: center;
+      display: inline-flex;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      align-items: center;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 10px;
+      color: var(--accent);
+      display: inline-flex;
+      height: 34px;
+      justify-content: center;
+      width: 34px;
+    }
+
+    .nav-links {
+      align-items: center;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      position: relative;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a::after {
+      background: var(--accent);
+      bottom: -9px;
+      content: "";
+      height: 2px;
+      left: 0;
+      position: absolute;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.25s ease;
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
+    }
+
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-toggle {
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      cursor: pointer;
+      display: none;
+    }
+
+    /* Hero */
+    .hero {
+      align-items: center;
+      display: flex;
+      min-height: 100vh;
+      overflow: hidden;
+      padding: 150px 0 100px;
+      position: relative;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+      display: block;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      margin: 28px 0 36px;
+      max-width: 650px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .button {
+      align-items: center;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      font-size: 0.86rem;
+      font-weight: 700;
+      gap: 10px;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: #04121a;
+    }
+
+    .button-primary:hover {
+      background: #67d2fc;
+    }
+
+    .button-secondary {
+      background: rgba(16, 24, 38, 0.72);
+      border-color: var(--line);
+      color: var(--text);
+    }
+
+    .button-secondary:hover {
+      background: var(--card-light);
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+
+    .hero-visual {
+      height: 430px;
+      pointer-events: none;
+      position: absolute;
+      right: -70px;
+      top: 23%;
+      width: 580px;
+    }
+
+    .pipeline {
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 22px;
+      height: 300px;
+      padding: 24px;
+      position: relative;
+      transform: rotate(-7deg);
+      width: 500px;
+    }
+
+    .pipeline::before,
+    .pipeline::after {
+      border: 1px solid rgba(34, 197, 94, 0.22);
+      border-radius: 22px;
+      content: "";
+      inset: 15px;
+      position: absolute;
+    }
+
+    .pipeline::after {
+      border-color: rgba(56, 189, 248, 0.14);
+      inset: 30px;
+    }
+
+    .pipeline-line {
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      height: 1px;
+      left: 10%;
+      position: absolute;
+      top: 50%;
+      width: 80%;
+    }
+
+    .pipeline-node {
+      align-items: center;
+      background: var(--card);
+      border: 1px solid rgba(56, 189, 248, 0.55);
+      border-radius: 50%;
+      box-shadow: 0 0 0 7px rgba(56, 189, 248, 0.06), 0 0 26px rgba(56, 189, 248, 0.3);
+      display: flex;
+      height: 48px;
+      justify-content: center;
+      position: absolute;
+      top: calc(50% - 24px);
+      width: 48px;
+      z-index: 2;
+    }
+
+    .node-one { left: 12%; }
+    .node-two { left: 43%; }
+    .node-three { right: 12%; }
+
+    .check {
+      color: var(--accent-strong);
+      font-size: 1.2rem;
+    }
+
+    .status-card {
+      background: rgba(16, 24, 38, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      font-size: 0.74rem;
+      left: 30px;
+      padding: 14px 17px;
+      position: absolute;
+      top: 70px;
+      width: 180px;
+    }
+
+    .status-card strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .status-row {
+      align-items: center;
+      color: var(--muted);
+      display: flex;
+      gap: 7px;
+    }
+
+    .status-dot {
+      background: var(--accent-strong);
+      border-radius: 50%;
+      height: 7px;
+      width: 7px;
+    }
+
+    /* About */
+    .about-grid {
+      align-items: start;
+      display: grid;
+      gap: 70px;
+      grid-template-columns: 1.1fr 0.9fr;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      font-size: 1.03rem;
+      margin-bottom: 19px;
+    }
+
+    .about-copy p strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 28px;
+    }
+
+    .badge {
+      background: rgba(16, 24, 38, 0.72);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      padding: 7px 11px;
+    }
+
+    .principles {
+      border-left: 1px solid rgba(56, 189, 248, 0.4);
+      display: grid;
+      gap: 23px;
+      padding-left: 27px;
+    }
+
+    .principle {
+      position: relative;
+    }
+
+    .principle::before {
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+      content: "";
+      height: 7px;
+      left: -31px;
+      position: absolute;
+      top: 7px;
+      width: 7px;
+    }
+
+    .principle h3 {
+      font-size: 1rem;
+      margin-bottom: 5px;
+    }
+
+    .principle p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .project-card {
+      background: linear-gradient(145deg, var(--card), rgba(16, 24, 38, 0.68));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      min-height: 490px;
+      overflow: hidden;
+      position: relative;
+      transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(56, 189, 248, 0.42);
+      box-shadow: var(--shadow);
+      transform: translateY(-7px);
+    }
+
+    .project-top {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+      padding: 24px 24px 0;
+    }
+
+    .project-icon {
+      align-items: center;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-radius: 12px;
+      color: var(--accent);
+      display: flex;
+      height: 45px;
+      justify-content: center;
+      width: 45px;
+    }
+
+    .project-number {
+      color: var(--muted-dark);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.82rem;
+    }
+
+    .project-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 26px 24px 24px;
+    }
+
+    .project-body h3 {
+      margin-bottom: 13px;
+    }
+
+    .project-body p {
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 21px;
+    }
+
+    .project-detail {
+      border-top: 1px solid var(--line);
+      margin-bottom: 20px;
+      padding-top: 17px;
+    }
+
+    .project-detail h4 {
+      color: var(--text);
+      font-family: "Inter", sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.03em;
+      margin-bottom: 5px;
+      text-transform: uppercase;
+    }
+
+    .project-detail p {
+      font-size: 0.82rem;
+      margin: 0;
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 22px;
+    }
+
+    .tech {
+      background: rgba(56, 189, 248, 0.08);
+      border-radius: 6px;
+      color: #9bdcf8;
+      font-size: 0.7rem;
+      padding: 5px 8px;
+    }
+
+    .project-link {
+      align-items: center;
+      color: var(--accent);
+      display: inline-flex;
+      font-size: 0.8rem;
+      font-weight: 700;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .project-link span {
+      transition: transform 0.25s ease;
+    }
+
+    .project-link:hover span {
+      transform: translateX(4px);
+    }
+
+    .project-card:nth-child(2) .project-icon {
+      background: var(--success-soft);
+      border-color: rgba(34, 197, 94, 0.22);
+      color: var(--accent-strong);
+    }
+
+    .project-card:nth-child(2) .tech {
+      background: rgba(34, 197, 94, 0.08);
+      color: #8be5a9;
+    }
+
+    .project-card:nth-child(3) .project-icon {
+      background: rgba(168, 178, 193, 0.1);
+      color: #d5dce5;
+    }
+
+    /* Experience */
+    .timeline {
+      margin-left: 10px;
+      max-width: 900px;
+      position: relative;
+    }
+
+    .timeline::before {
+      background: linear-gradient(var(--accent), rgba(56, 189, 248, 0.06));
+      content: "";
+      height: 100%;
+      left: 8px;
+      position: absolute;
+      top: 0;
+      width: 1px;
+    }
+
+    .timeline-item {
+      padding: 0 0 48px 54px;
+      position: relative;
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-marker {
+      background: var(--bg);
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+      height: 17px;
+      left: 0;
+      position: absolute;
+      top: 2px;
+      width: 17px;
+    }
+
+    .timeline-period {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 7px;
+    }
+
+    .timeline-company {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 13px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      max-width: 720px;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .skill-group {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 22px;
+    }
+
+    .skill-group h3 {
+      font-size: 1rem;
+      margin-bottom: 22px;
+    }
+
+    .skill {
+      margin-bottom: 16px;
+    }
+
+    .skill:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-label {
+      align-items: center;
+      color: var(--muted);
+      display: flex;
+      font-size: 0.78rem;
+      justify-content: space-between;
+      margin-bottom: 7px;
+    }
+
+    .skill-label span:last-child {
+      color: var(--accent);
+      font-size: 0.7rem;
+    }
+
+    .skill-bar {
+      background: rgba(168, 178, 193, 0.12);
+      border-radius: 999px;
+      height: 4px;
+      overflow: hidden;
+    }
+
+    .skill-progress {
+      background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+      border-radius: inherit;
+      height: 100%;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .is-visible .skill-progress {
+      transform: scaleX(1);
+    }
+
+    /* Certifications */
+    .certifications-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .cert-card {
+      background: linear-gradient(145deg, var(--card), rgba(16, 24, 38, 0.62));
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      min-height: 175px;
+      padding: 22px;
+      position: relative;
+    }
+
+    .cert-card.featured {
+      border-color: rgba(34, 197, 94, 0.48);
+    }
+
+    .cert-card.featured::before {
+      background: var(--accent-strong);
+      border-radius: 0 0 5px 5px;
+      content: "";
+      height: 4px;
+      left: 22px;
+      position: absolute;
+      top: 0;
+      width: 42px;
+    }
+
+    .cert-label {
+      color: var(--accent);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .cert-card h3 {
+      font-size: 1rem;
+      margin: 16px 0 9px;
+    }
+
+    .cert-card p {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* Contact */
+    .contact-box {
+      align-items: end;
+      background:
+        linear-gradient(110deg, rgba(56, 189, 248, 0.11), transparent 46%),
+        var(--card);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 35px;
+      overflow: hidden;
+      padding: 55px;
+      position: relative;
+    }
+
+    .contact-box::after {
+      border: 1px solid rgba(56, 189, 248, 0.12);
+      border-radius: 50%;
+      content: "";
+      height: 320px;
+      position: absolute;
+      right: -130px;
+      top: -180px;
+      width: 320px;
+    }
+
+    .contact-box h2 {
+      max-width: 650px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      margin-top: 16px;
+      max-width: 530px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted-dark);
+      font-size: 0.78rem;
+      padding: 27px 0;
+    }
+
+    .footer-inner {
+      align-items: center;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 17px;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-visual {
+        opacity: 0.3;
+        right: -200px;
+      }
+
+      .about-grid {
+        gap: 45px;
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .project-card:last-child {
+        grid-column: span 2;
+      }
+
+      .skills-grid,
+      .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(var(--max-width), calc(100% - 30px));
+      }
+
+      .section {
+        padding: 78px 0;
+      }
+
+      .nav-inner {
+        height: 68px;
+      }
+
+      .nav-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        background: rgba(7, 16, 24, 0.97);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        display: none;
+        flex-direction: column;
+        gap: 22px;
+        padding: 23px;
+        position: absolute;
+        right: 15px;
+        top: 62px;
+        width: 200px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 135px 0 90px;
+      }
+
+      .hero-visual {
+        display: none;
+      }
+
+      .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        max-width: 270px;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .projects-grid,
+      .skills-grid,
+      .certifications-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-card:last-child {
+        grid-column: auto;
+      }
+
+      .contact-box {
+        align-items: start;
+        flex-direction: column;
+        padding: 32px 24px;
+      }
+
+      .footer-inner {
+        align-items: start;
+        flex-direction: column;
+        gap: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="Página inicial">
+        <span class="brand-mark">✓</span>
+        <span>PSL<span class="accent">.</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#competencias">Competências</a>
+        <a href="#certificacoes">Certificações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-content reveal">
+        <div class="eyebrow">Quality Assurance · Test Engineering</div>
+
+        <h1>
+          Pablo Soares
+          <span>Lopes.</span>
+        </h1>
+
+        <p class="hero-description">
+          Analista de Qualidade de Software com olhar analítico,
+          experiência em governança de TI e foco em transformar requisitos
+          em produtos confiáveis.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">
+            Conhecer projetos
+            <span>↓</span>
+          </a>
+
+          <a
+            class="button button-secondary"
+            href="https://www.linkedin.com/in/pablosoareslopes/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+            <span>↗</span>
+          </a>
+
+          <a
+            class="button button-secondary"
+            href="https://github.com/mpablosl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="pipeline">
+          <div class="pipeline-line"></div>
+
+          <div class="pipeline-node node-one">
+            <span class="check">✓</span>
+          </div>
+
+          <div class="pipeline-node node-two">
+            <span class="check">✓</span>
+          </div>
+
+          <div class="pipeline-node node-three">
+            <span class="check">✓</span>
+          </div>
+
+          <div class="status-card">
+            <strong>Quality pipeline</strong>
+            <div class="status-row">
+              <span class="status-dot"></span>
+              Validação concluída
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Contexto profissional</div>
+          <h2>Qualidade começa antes do primeiro teste.</h2>
+          <p class="section-intro">
+            Uma trajetória construída sobre processos, rastreabilidade,
+            análise crítica e melhoria contínua.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              Minha transição para <strong>Quality Assurance</strong> combina
+              estudos práticos em testes de software com mais de 14 anos de
+              experiência em <strong>Governança de TI, Gestão de Configuração,
+              Gestão de Ativos e Qualidade de Processos</strong>.
+            </p>
+
+            <p>
+              Essa base permite analisar sistemas não apenas pelo comportamento
+              esperado, mas também pela clareza dos requisitos, pelos riscos,
+              pela integridade dos dados e pela rastreabilidade das mudanças.
+            </p>
+
+            <p>
+              Atualmente, desenvolvo projetos de testes manuais, testes de API
+              e automação E2E. Meu objetivo é contribuir para equipes que
+              valorizem colaboração, prevenção de defeitos e aprendizado
+              contínuo.
+            </p>
+
+            <div class="badge-list" aria-label="Tecnologias e conhecimentos">
+              <span class="badge">Testes Manuais</span>
+              <span class="badge">Automação</span>
+              <span class="badge">Playwright</span>
+              <span class="badge">Cypress</span>
+              <span class="badge">Postman</span>
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+              <span class="badge">SQL</span>
+              <span class="badge">APIs</span>
+              <span class="badge">ISTQB CTFL</span>
+              <span class="badge">Scrum</span>
+              <span class="badge">Kanban</span>
+            </div>
+          </div>
+
+          <div class="principles reveal">
+            <article class="principle">
+              <h3>Raciocínio orientado a risco</h3>
+              <p>
+                Priorização de cenários com base em impacto, probabilidade e
+                criticidade para o negócio.
+              </p>
+            </article>
+
+            <article class="principle">
+              <h3>Rastreabilidade de ponta a ponta</h3>
+              <p>
+                Conexão entre requisitos, condições de teste, evidências,
+                defeitos e resultados.
+              </p>
+            </article>
+
+            <article class="principle">
+              <h3>Qualidade como processo</h3>
+              <p>
+                Atuação preventiva, colaboração com o time e busca constante
+                por melhoria nos fluxos de entrega.
+              </p>
+            </article>
+
+            <article class="principle">
+              <h3>Aprendizado aplicado</h3>
+              <p>
+                Estudos transformados em artefatos públicos, experimentos
+                reproduzíveis e projetos documentados.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Laboratório de qualidade</div>
+          <h2>Projetos que mostram o processo.</h2>
+          <p class="section-intro">
+            Cada repositório representa uma etapa prática da evolução em
+            Engenharia de Testes: analisar, documentar, executar e automatizar.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" />
+                  <path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20M8 7h8M8 11h6" />
+                </svg>
+              </div>
+              <span class="project-number">01 / 03</span>
+            </div>
+
+            <div class="project-body">
+              <h3>QA Portfolio — SauceDemo</h3>
+
+              <p>
+                Portfólio de testes aplicado a um e-commerce, reunindo
+                planejamento, casos manuais, testes exploratórios, API e
+                automação de fluxos críticos.
+              </p>
+
+              <div class="project-detail">
+                <h4>Objetivo</h4>
+                <p>
+                  Validar autenticação, inventário, carrinho e checkout com
+                  documentação rastreável e execução automatizada.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4>Principais aprendizados</h4>
+                <p>
+                  Modelagem de testes, reporte de bugs, evidências, Cypress,
+                  Postman e organização de testware.
+                </p>
+              </div>
+
+              <div class="tech-list">
+                <span class="tech">Cypress</span>
+                <span class="tech">Postman</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">GitHub</span>
+              </div>
+
+              <a
+                class="project-link"
+                href="https://github.com/mpablosl/qa-portfolio-saucedemo"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver repositório <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M12 3v18M3 12h18" />
+                  <path d="m5.5 5.5 13 13M18.5 5.5l-13 13" opacity=".5" />
+                </svg>
+              </div>
+              <span class="project-number">02 / 03</span>
+            </div>
+
+            <div class="project-body">
+              <h3>OpenCart QA Portfolio</h3>
+
+              <p>
+                Laboratório de testes manuais desenvolvido sobre uma loja
+                virtual, com foco no pensamento analítico e na documentação
+                de um projeto realista.
+              </p>
+
+              <div class="project-detail">
+                <h4>Objetivo</h4>
+                <p>
+                  Percorrer o ciclo de qualidade desde a análise da base de
+                  teste até a execução e o registro de defeitos.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4>Principais aprendizados</h4>
+                <p>
+                  Regras de negócio, condições de teste, cenários, casos,
+                  rastreabilidade e comunicação de dúvidas.
+                </p>
+              </div>
+
+              <div class="tech-list">
+                <span class="tech">Testes Manuais</span>
+                <span class="tech">Markdown</span>
+                <span class="tech">Rastreabilidade</span>
+                <span class="tech">Cypress</span>
+              </div>
+
+              <a
+                class="project-link"
+                href="https://github.com/mpablosl/opencart-qa-portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver repositório <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <path d="M8 9h8M8 13h5M8 17h3" />
+                </svg>
+              </div>
+              <span class="project-number">03 / 03</span>
+            </div>
+
+            <div class="project-body">
+              <h3>QA Playwright</h3>
+
+              <p>
+                Repositório dedicado ao estudo e à prática de automação de
+                testes com Playwright, ampliando a cobertura de ferramentas
+                para aplicações web.
+              </p>
+
+              <div class="project-detail">
+                <h4>Objetivo</h4>
+                <p>
+                  Desenvolver uma base prática para testes automatizados
+                  modernos, reutilizáveis e integráveis ao fluxo de entrega.
+                </p>
+              </div>
+
+              <div class="project-detail">
+                <h4>Principais aprendizados</h4>
+                <p>
+                  Estruturação de suítes, seletores, validações e evolução da
+                  automação orientada à confiabilidade.
+                </p>
+              </div>
+
+              <div class="tech-list">
+                <span class="tech">Playwright</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">E2E</span>
+                <span class="tech">Git</span>
+              </div>
+
+              <a
+                class="project-link"
+                href="https://github.com/mpablosl/qa-playwright"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver repositório <span>↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Trajetória</div>
+          <h2>Experiência que fortalece a qualidade.</h2>
+          <p class="section-intro">
+            Antes de testar sistemas, é preciso compreender processos,
+            dependências, riscos e impactos.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-period">Experiência corporativa</div>
+            <h3>Governança de TI e Qualidade de Processos</h3>
+            <div class="timeline-company">
+              IBM · Bradesco Seguros · Prudential
+            </div>
+            <p>
+              Mais de 14 anos atuando em ambientes corporativos de grande
+              porte, com responsabilidades relacionadas a governança,
+              auditoria, conformidade, qualidade operacional, indicadores e
+              integridade das informações.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-period">Competências transferíveis</div>
+            <h3>Gestão de Configuração e Ativos</h3>
+            <div class="timeline-company">
+              Controle, organização e rastreabilidade de informações críticas
+            </div>
+            <p>
+              Experiência com gestão de mudanças, CMDB, ativos de TI,
+              ServiceNow, SCCM e IBM Maximo. Essa vivência contribui
+              diretamente para atenção aos detalhes, análise de impacto e
+              controle de versões.
+            </p>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-marker"></span>
+            <div class="timeline-period">Momento atual</div>
+            <h3>Transição estratégica para Quality Assurance</h3>
+            <div class="timeline-company">
+              QA Manual · Testes de API · Automação E2E
+            </div>
+            <p>
+              Construção de portfólio prático com base no ISTQB CTFL 4.0,
+              aplicando particionamento de equivalência, análise de valor
+              limite, testes funcionais, exploratórios, reporte de bugs e
+              automação com Cypress e Playwright.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competências -->
+    <section class="section" id="competencias">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Stack de trabalho</div>
+          <h2>Competências em evolução contínua.</h2>
+          <p class="section-intro">
+            Uma combinação de fundamentos sólidos, ferramentas práticas e
+            mentalidade orientada à melhoria.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Testes</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>Testes funcionais</span><span>Prática</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Testes exploratórios</span><span>Prática</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Casos e cenários</span><span>Prática</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Automação</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>Cypress</span><span>Em evolução</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 76%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Playwright</span><span>Em evolução</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 68%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>JavaScript</span><span>Em evolução</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Ferramentas</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>Jira e DevOps</span><span>Prática</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 78%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Postman e APIs</span><span>Em evolução</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Git e GitHub</span><span>Prática</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3>Processos</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>Governança de TI</span><span>Sólida</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 96%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Gestão de mudanças</span><span>Sólida</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Scrum e Kanban</span><span>Conhecimento</span></div>
+              <div class="skill-bar"><div class="skill-progress" style="width: 74%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificações -->
+    <section class="section" id="certificacoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Formação e certificações</div>
+          <h2>Fundamentos que orientam a prática.</h2>
+          <p class="section-intro">
+            Certificações, formação acadêmica e estudos direcionados à
+            qualidade, governança e tecnologia.
+          </p>
+        </div>
+
+        <div class="certifications-grid">
+          <article class="cert-card featured reveal">
+            <div class="cert-label">Quality Assurance</div>
+            <h3>ISTQB Certified Tester — CTFL 4.0</h3>
+            <p>ISTQB · Ano não informado</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Gestão de serviços</div>
+            <h3>ITIL Foundation</h3>
+            <p>Axelos · Ano não informado</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Governança</div>
+            <h3>COBIT Foundation</h3>
+            <p>ISACA · Ano não informado</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Qualidade</div>
+            <h3>Auditor Interno ISO 9001:2015</h3>
+            <p>Formação profissional · Ano não informado</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Formação acadêmica</div>
+            <h3>MBA em Gerenciamento de Projetos</h3>
+            <p>Instituição não informada · Concluído</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Formação acadêmica</div>
+            <h3>Sistemas de Informação</h3>
+            <p>Instituição não informada · Formação superior</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Capacitação</div>
+            <h3>QA Experience</h3>
+            <p>DIO · Programa de formação prática</p>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-label">Desenvolvimento</div>
+            <h3>JavaScript para QA e Node.js</h3>
+            <p>Estudos práticos · Em evolução contínua</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <div class="eyebrow">Próximo passo</div>
+            <h2>Vamos construir produtos mais confiáveis.</h2>
+            <p>
+              Estou aberto a conexões com profissionais, equipes e empresas
+              que valorizem qualidade, colaboração e melhoria contínua.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a
+              class="button button-primary"
+              href="mailto:mpablosl@gmail.com"
+            >
+              Enviar e-mail
+              <span>↗</span>
+            </a>
+
+            <a
+              class="button button-secondary"
+              href="https://www.linkedin.com/in/pablosoareslopes/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+              <span>↗</span>
+            </a>
+
+            <a
+              class="button button-secondary"
+              href="https://github.com/mpablosl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Pablo Soares Lopes. Construído com foco em qualidade.</span>
+
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="mailto:mpablosl@gmail.com">E-mail</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const navLinks = document.querySelector(".nav-links");
+    const navItems = document.querySelectorAll(".nav-links a");
+    const sections = document.querySelectorAll("main section[id]");
+    const revealElements = document.querySelectorAll(".reveal");
+
+    navToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", isOpen);
+    });
+
+    navItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12
+      }
+    );
+
+    revealElements.forEach((element) => {
+      revealObserver.observe(element);
+    });
+
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navItems.forEach((item) => {
+              item.classList.toggle(
+                "active",
+                item.getAttribute("href") === `#${entry.target.id}`
+              );
+            });
+          }
+        });
+      },
+      {
+        rootMargin: "-35% 0px -55% 0px"
+      }
+    );
+
+    sections.forEach((section) => {
+      sectionObserver.observe(section);
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener("click", (event) => {
+        const target = document.querySelector(anchor.getAttribute("href"));
+
+        if (target) {
+          event.preventDefault();
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
